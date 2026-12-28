@@ -18,13 +18,13 @@ sub getpathtype{
 	my $path = $_[0];
 
 	if (-d $path){
-		return "DIRECTORY";
+		return "D";
 	}
 	elsif (-f $path){
-		return "FILE";
+		return "F";
 	} 
 	else {
-		return "UNKNOWN";
+		return "U";
 	}
 }	
 
@@ -47,8 +47,8 @@ sub parseargs{
 
 my ($arghash_ptr, $count) = parseargs(@ARGV);
 
-print "Found $count files\n";
+print "Found $count paths\n";
 foreach my $key (keys %{$arghash_ptr}) {
-	print "$key : $arghash_ptr->{$key}\n";
+	print "$arghash_ptr->{$key} : $key\n";
 }
 
