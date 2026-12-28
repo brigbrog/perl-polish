@@ -1,4 +1,4 @@
-### Perl Polish
+# Perl Polish
 
 ## A CLI for automated code documentation
 
